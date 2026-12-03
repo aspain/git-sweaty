@@ -19004,5 +19004,31 @@
     "start_date_local": "2026-12-01T07:03:44",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25267745609",
+    "moving_time": 3955.867919921875,
+    "name": "Strength",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-02T07:04:41",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 4927.43994140625,
+    "elevation_gain": 132.0,
+    "id": "25278683169",
+    "moving_time": 2219.0,
+    "name": "Baltimore County Trail Running",
+    "raw_activity_type": "trail_running",
+    "raw_type": "trail_running",
+    "start_date_local": "2026-12-03T07:30:05",
+    "type": "TrailRun",
+    "year": 2026
   }
 ]
