@@ -19147,5 +19147,18 @@
     "start_date_local": "2026-12-15T07:20:34",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 5531.9501953125,
+    "elevation_gain": 144.0,
+    "id": "25413795008",
+    "moving_time": 2457.5330200195312,
+    "name": "Baltimore County Trail Running",
+    "raw_activity_type": "trail_running",
+    "raw_type": "trail_running",
+    "start_date_local": "2026-12-16T07:17:48",
+    "type": "TrailRun",
+    "year": 2026
   }
 ]
