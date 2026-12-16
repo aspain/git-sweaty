@@ -19134,5 +19134,18 @@
     "start_date_local": "2026-12-14T07:34:12",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25409842357",
+    "moving_time": 4072.10595703125,
+    "name": "Strength",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-15T07:20:34",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
