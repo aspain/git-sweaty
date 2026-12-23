@@ -19225,5 +19225,18 @@
     "start_date_local": "2026-12-22T07:43:32",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 5510.3701171875,
+    "elevation_gain": 147.0,
+    "id": "25483406314",
+    "moving_time": 2448.2559814453125,
+    "name": "Baltimore County Trail Running",
+    "raw_activity_type": "trail_running",
+    "raw_type": "trail_running",
+    "start_date_local": "2026-12-23T07:26:45",
+    "type": "TrailRun",
+    "year": 2026
   }
 ]
