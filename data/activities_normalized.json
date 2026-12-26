@@ -19238,5 +19238,31 @@
     "start_date_local": "2026-12-23T07:26:45",
     "type": "TrailRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 454.5199890136719,
+    "elevation_gain": 18.0,
+    "id": "25512125743",
+    "moving_time": 171.0,
+    "name": "Baltimore County Trail Running",
+    "raw_activity_type": "trail_running",
+    "raw_type": "trail_running",
+    "start_date_local": "2026-12-26T09:18:26",
+    "type": "TrailRun",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 5127.7099609375,
+    "elevation_gain": 129.0,
+    "id": "25512149893",
+    "moving_time": 2281.0979614257812,
+    "name": "Baltimore County Trail Running",
+    "raw_activity_type": "trail_running",
+    "raw_type": "trail_running",
+    "start_date_local": "2026-12-26T09:24:59",
+    "type": "TrailRun",
+    "year": 2026
   }
 ]

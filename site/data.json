@@ -13319,6 +13319,24 @@
       "type": "TrailRun",
       "url": "https://connect.garmin.com/modern/activity/25483406314",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 9,
+      "name": "Baltimore County Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/25512125743",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 9,
+      "name": "Baltimore County Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/25512149893",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -25165,6 +25183,16 @@
           "distance": 5510.3701171875,
           "elevation_gain": 147.0,
           "moving_time": 2448.2559814453125
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "25512125743",
+            "25512149893"
+          ],
+          "count": 2,
+          "distance": 5582.229949951172,
+          "elevation_gain": 147.0,
+          "moving_time": 2452.0979614257812
         }
       },
       "VirtualRide": {
@@ -26628,7 +26656,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/769515be-3a2a-41db-8416-34d02a94f100",
-  "generated_at": "2026-12-25T20:23:36.325819+00:00",
+  "generated_at": "2026-12-26T19:15:48.681012+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/769515be-3a2a-41db-8416-34d02a94f100",
   "repo": "aspain/git-sweaty",
