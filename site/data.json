@@ -13337,6 +13337,15 @@
       "type": "TrailRun",
       "url": "https://connect.garmin.com/modern/activity/25512149893",
       "year": 2026
+    },
+    {
+      "date": "2026-12-27",
+      "hour": 9,
+      "name": "Strength",
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "url": "https://connect.garmin.com/modern/activity/25523198244",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -26343,6 +26352,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3594.318115234375
+        },
+        "2026-12-27": {
+          "activity_ids": [
+            "25523198244"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3732.4541015625
         }
       },
       "Workout": {
@@ -26656,7 +26674,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/769515be-3a2a-41db-8416-34d02a94f100",
-  "generated_at": "2026-12-26T19:15:48.681012+00:00",
+  "generated_at": "2026-12-27T19:25:34.305281+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/769515be-3a2a-41db-8416-34d02a94f100",
   "repo": "aspain/git-sweaty",
