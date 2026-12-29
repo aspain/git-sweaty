@@ -19277,5 +19277,18 @@
     "start_date_local": "2026-12-27T09:12:20",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25534185231",
+    "moving_time": 5639.0341796875,
+    "name": "Indoor Cycling",
+    "raw_activity_type": "indoor_cycling",
+    "raw_type": "indoor_cycling",
+    "start_date_local": "2026-12-28T09:00:10",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
