@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:02:40.032730+00:00",
+  "generated_at": "2026-12-31T21:11:20.118149+00:00",
   "years": {
     "2019": {
       "VirtualRide": {
@@ -13031,6 +13031,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3732.4541015625
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "25567266888"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2994.916015625
         }
       },
       "Workout": {
