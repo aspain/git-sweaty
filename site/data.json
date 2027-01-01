@@ -26728,7 +26728,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/769515be-3a2a-41db-8416-34d02a94f100",
-  "generated_at": "2026-12-31T21:11:20.136568+00:00",
+  "generated_at": "2027-01-01T21:34:15.351045+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/769515be-3a2a-41db-8416-34d02a94f100",
   "repo": "aspain/git-sweaty",
@@ -26790,6 +26790,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
