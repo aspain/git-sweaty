@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:34:15.335064+00:00",
+  "generated_at": "2027-01-02T19:51:30.199286+00:00",
   "years": {
     "2019": {
       "VirtualRide": {
@@ -13348,6 +13348,19 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 9407.7431640625
+        }
+      }
+    },
+    "2027": {
+      "TrailRun": {
+        "2027-01-02": {
+          "activity_ids": [
+            "25588626243"
+          ],
+          "count": 1,
+          "distance": 5413.18017578125,
+          "elevation_gain": 138.0,
+          "moving_time": 2345.9869842529297
         }
       }
     }
